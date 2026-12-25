@@ -12,6 +12,8 @@
 
 <img src="images/slider.jpg" alt="App banner" width="600" />
 
+### 🚀 [Open the live demo](https://mdfarhadhossenimon.netlify.app/my-first-project/)
+
 </div>
 
 ---
